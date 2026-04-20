@@ -1,0 +1,143 @@
+.impact-categories {
+    padding: 5rem 0;
+    background: var(--white);
+}
+
+.impact-tabs {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 3rem;
+    flex-wrap: wrap;
+}
+
+.tab-btn {
+    padding: 12px 30px;
+    background: var(--light);
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: var(--transition);
+}
+
+.tab-btn:hover {
+    background: var(--primary);
+    color: var(--white);
+}
+
+.tab-btn.active {
+    background: var(--primary);
+    color: var(--white);
+}
+
+.tab-content {
+    display: none;
+}
+
+.tab-content.active {
+    display: block;
+    animation: fadeInUp 0.5s ease;
+}
+
+.impact-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 2rem;
+}
+
+.impact-card {
+    background: var(--light);
+    border-radius: 15px;
+    overflow: hidden;
+    transition: var(--transition);
+}
+
+.impact-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow);
+}
+
+.impact-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.impact-info {
+    padding: 1.5rem;
+}
+
+.impact-info h3 {
+    color: var(--primary);
+    margin-bottom: 1rem;
+}
+
+.impact-info ul {
+    list-style: none;
+    margin-top: 1rem;
+}
+
+.impact-info ul li {
+    margin-bottom: 0.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.impact-info ul li i {
+    color: var(--danger);
+    width: 20px;
+}
+
+/* Case Studies */
+.case-studies {
+    padding: 5rem 0;
+    background: var(--light);
+}
+
+.case-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.case-card {
+    background: var(--white);
+    padding: 2rem;
+    border-radius: 15px;
+    border-left: 4px solid var(--primary);
+}
+
+.case-card h3 {
+    color: var(--primary);
+    margin-bottom: 1rem;
+}
+
+.severity-high {
+    background: var(--danger);
+    color: white;
+    padding: 0.2rem 0.5rem;
+    border-radius: 5px;
+    font-size: 0.85rem;
+}
+
+.severity-medium {
+    background: var(--warning);
+    color: var(--dark);
+    padding: 0.2rem 0.5rem;
+    border-radius: 5px;
+    font-size: 0.85rem;
+}
+
+@media (max-width: 768px) {
+    .impact-tabs {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .tab-btn {
+        width: 200px;
+    }
+}

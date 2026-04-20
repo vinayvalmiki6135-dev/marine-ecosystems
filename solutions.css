@@ -1,0 +1,219 @@
+.solutions-overview {
+    padding: 5rem 0;
+    background: var(--white);
+}
+
+.solution-categories {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.category-card {
+    text-align: center;
+    padding: 2rem;
+    background: var(--light);
+    border-radius: 15px;
+    transition: var(--transition);
+}
+
+.category-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow);
+}
+
+.category-card i {
+    font-size: 3rem;
+    color: var(--primary);
+    margin-bottom: 1rem;
+}
+
+/* Individual Actions */
+.individual-actions {
+    padding: 5rem 0;
+    background: var(--light);
+}
+
+.actions-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.action-card {
+    background: var(--white);
+    padding: 2rem;
+    border-radius: 15px;
+    transition: var(--transition);
+}
+
+.action-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow);
+}
+
+.action-icon {
+    width: 70px;
+    height: 70px;
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1.5rem;
+}
+
+.action-icon i {
+    font-size: 2rem;
+    color: var(--white);
+}
+
+.action-card h3 {
+    color: var(--primary);
+    margin-bottom: 1rem;
+}
+
+.action-card ul {
+    list-style: none;
+    margin: 1rem 0;
+}
+
+.action-card ul li {
+    margin-bottom: 0.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.action-card ul li i {
+    color: var(--success);
+}
+
+.impact-metric {
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid #ddd;
+    text-align: center;
+}
+
+.impact-number {
+    display: block;
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--primary);
+}
+
+/* Cleanup Section */
+.cleanup-section {
+    padding: 5rem 0;
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    color: var(--white);
+}
+
+.cleanup-stats {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 2rem;
+    margin: 3rem 0;
+    text-align: center;
+}
+
+.cleanup-stats .stat-value {
+    font-size: 2.5rem;
+    font-weight: 800;
+}
+
+.cleanup-guide {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 2rem;
+    border-radius: 15px;
+    margin-top: 2rem;
+}
+
+.cleanup-guide ol {
+    margin: 1rem 0 1rem 1.5rem;
+}
+
+.cleanup-guide li {
+    margin-bottom: 0.5rem;
+}
+
+/* Innovation Section */
+.innovation-section {
+    padding: 5rem 0;
+    background: var(--white);
+}
+
+.innovations-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.innovation-card {
+    background: var(--light);
+    padding: 2rem;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.innovation-card i {
+    font-size: 3rem;
+    color: var(--primary);
+    margin-bottom: 1rem;
+}
+
+/* Pledge Section */
+.pledge-section {
+    padding: 5rem 0;
+    background: var(--light);
+}
+
+.pledge-card {
+    background: var(--white);
+    padding: 3rem;
+    border-radius: 15px;
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.pledge-options {
+    text-align: left;
+    margin: 2rem 0;
+}
+
+.pledge-option {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+    cursor: pointer;
+}
+
+.pledge-option input {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+}
+
+.pledge-counter {
+    margin-top: 1rem;
+    font-size: 0.9rem;
+    color: var(--gray);
+}
+
+#pledgeCount {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--primary);
+}
+
+@media (max-width: 768px) {
+    .pledge-card {
+        padding: 2rem;
+    }
+}
